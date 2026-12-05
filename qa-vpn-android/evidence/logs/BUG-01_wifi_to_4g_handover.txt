@@ -1,0 +1,29 @@
+12-05 12:02:29.366  3460  6005 W RethinkDnsVpn: no network to bind, who: Exit, fd: 113, addr: 172.66.147.243:80
+12-05 12:02:29.784  6031  6031 I QA_MARK : BUG-01 repro #2 Wi-Fi -> 4G
+12-05 12:02:31.409  3460  5984 W ConnectivityEvents: getNetworkSSID: SSID is null or unknown for network 475852099597
+12-05 12:02:31.524  3460  5984 W ConnectivityEvents: getNetworkSSID: SSID is null or unknown for network 480147066893
+12-05 12:02:31.792  3460  4006 I RethinkDnsVpn: nw lifecycle; NETWORK_LOST, netId: 110, ssid: null
+12-05 12:02:32.741   553   742 D ConnectivityService: Switching to new default network: NetworkAgentInfo{ ni{[type: MOBILE[LTE], state: CONNECTED/CONNECTED, reason: (unspecified), extra: epc.tmobile.com, failover: false, available: true, roaming: false]}  netw
+12-05 12:02:38.914  3460  5984 I ConnectivityEvents: inform network change: 0, useActive? true, metered? false
+12-05 12:02:38.916  3460  5984 I RethinkDnsVpn: getUnderlays: use active? true; fail-open? true; null on lockdown? false; networks: null; null-underlay? true
+12-05 12:02:38.917  3460  5984 W RethinkDnsVpn: getUnderlays: no underlying networks found
+12-05 12:02:38.932  3460  5984 I RethinkDnsVpn: VpnService;; nw disconnect, restart vpn? false
+12-05 12:02:41.998  3460  5984 I ConnectivityEvents: determineVpnProtos; has4? false, has6? false, {InterfaceName: tun1 LinkAddresses: [ 10.111.222.1/24 ] DnsAddresses: [ /10.111.222.3 ] Domains:  MTU: 1500 Routes: [ 10.111.222.3/32 -> 0.0.0.0 tun1 mtu 0,0.0.0
+12-05 12:02:42.006  3460  5984 I ConnectivityEvents: process message active nws, currNws: [NetworkProperties(network=101, capabilities=[ Transports: CELLULAR Capabilities: MMS&SUPL&DUN&FOTA&IMS&CBS&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND
+12-05 12:02:42.013  3460  5984 I ConnectivityEvents: Connected network: 437197393933 Cellular, netid: 101, new? true, test? false,cellular? true, metered? true, dns-changed? false, link-address-changed? false, activeSsid: null, captive? false
+12-05 12:02:42.038  3460  5984 I ConnectivityEvents: skip: 437197393933, netid: 101, cap: [ Transports: CELLULAR Capabilities: MMS&SUPL&DUN&FOTA&IMS&CBS&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&PARTIAL_CONNECTI
+12-05 12:02:42.040  3460  5984 I ConnectivityEvents: redo reachability, try: 3
+12-05 12:03:12.054  3460  5984 I ConnectivityEvents: inform network change: 0, useActive? true, metered? true
+12-05 12:03:12.060  3460  5984 I RethinkDnsVpn: getUnderlays: use active? true; fail-open? true; null on lockdown? false; networks: null; null-underlay? true
+12-05 12:03:12.064  3460  5984 W RethinkDnsVpn: getUnderlays: no underlying networks found
+12-05 12:03:12.079  3460  5984 I RethinkDnsVpn: VpnService;; nw disconnect, restart vpn? false
+12-05 12:03:15.122  3460  5984 I ConnectivityEvents: determineVpnProtos; has4? false, has6? false, {InterfaceName: tun1 LinkAddresses: [ 10.111.222.1/24 ] DnsAddresses: [ /10.111.222.3 ] Domains:  MTU: 1500 Routes: [ 10.111.222.3/32 -> 0.0.0.0 tun1 mtu 0,0.0.0
+12-05 12:03:15.132  3460  5984 I ConnectivityEvents: process message active nws, currNws: [NetworkProperties(network=101, capabilities=[ Transports: CELLULAR Capabilities: MMS&SUPL&DUN&FOTA&IMS&CBS&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND
+12-05 12:03:15.132  3460  5984 I ConnectivityEvents: Connected network: 437197393933 Cellular, netid: 101, new? false, test? false,cellular? true, metered? true, dns-changed? false, link-address-changed? false, activeSsid: null, captive? false
+12-05 12:03:15.151  3460  5984 I ConnectivityEvents: skip: 437197393933, netid: 101, cap: [ Transports: CELLULAR Capabilities: MMS&SUPL&DUN&FOTA&IMS&CBS&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&PARTIAL_CONNECTI
+12-05 12:03:15.152  3460  5984 I ConnectivityEvents: redo reachability, try: 4
+12-05 12:03:15.156  3460  5984 I ConnectivityEvents: inform network change: 0, useActive? true, metered? true
+12-05 12:03:15.157  3460  5984 I RethinkDnsVpn: getUnderlays: use active? true; fail-open? true; null on lockdown? false; networks: null; null-underlay? true
+12-05 12:03:15.158  3460  5984 W RethinkDnsVpn: getUnderlays: no underlying networks found
+12-05 12:03:15.175  3460  5984 I RethinkDnsVpn: VpnService;; nw disconnect, restart vpn? false
+12-05 12:03:20.069  3460  6005 W RethinkDnsVpn: no network to bind, who: Exit, fd: 113, addr: 216.239.35.8:123

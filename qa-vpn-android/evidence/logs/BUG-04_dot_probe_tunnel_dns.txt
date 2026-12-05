@@ -1,0 +1,60 @@
+12-05 11:36:38.245  3460  4024 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58478), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:36:38.908  3460  4033 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:fe17c12bfa61d31d,UID:1051,IP:,} for src(10.111.222.1: 58478), dest(10.111.222.3:853, )
+12-05 11:36:38.974  3460  3503 I Firestack: tcp: fe17c12bfa61d31d firewalled from 10.111.222.1:58478 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:45:41.680  3460  4774 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58546), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:45:41.755  3460  4775 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:2cea27628adcfb43,UID:1051,IP:,} for src(10.111.222.1: 58546), dest(10.111.222.3:853, )
+12-05 11:45:41.867  3460  4025 I Firestack: tcp: 2cea27628adcfb43 firewalled from 10.111.222.1:58546 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:46:13.348  3460  4834 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58572), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:46:13.985  3460  4836 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:bd37e595d12aacdb,UID:1051,IP:,} for src(10.111.222.1: 58572), dest(10.111.222.3:853, )
+12-05 11:46:14.122  3460  3496 I Firestack: tcp: bd37e595d12aacdb firewalled from 10.111.222.1:58572 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:46:34.694  3460  4888 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58606), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:46:35.206  3460  4889 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:bbb25caea81a2198,UID:1051,IP:,} for src(10.111.222.1: 58606), dest(10.111.222.3:853, )
+12-05 11:46:35.540  3460  4789 I Firestack: tcp: bbb25caea81a2198 firewalled from 10.111.222.1:58606 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:46:39.876  3460  4888 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58608), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:46:41.121  3460  4889 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:a2ca5a801066bd5f,UID:1051,IP:,} for src(10.111.222.1: 58608), dest(10.111.222.3:853, )
+12-05 11:46:44.947  3460  3496 I Firestack: tcp: a2ca5a801066bd5f firewalled from 10.111.222.1:58608 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 3s
+12-05 11:47:05.507  3460  4939 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58632), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:47:07.196  3460  4941 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:99d465e0ab4dd8a2,UID:1051,IP:,} for src(10.111.222.1: 58632), dest(10.111.222.3:853, )
+12-05 11:47:07.853  3460  4788 I Firestack: tcp: 99d465e0ab4dd8a2 firewalled from 10.111.222.1:58632 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:47:37.914  3460  5001 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58664), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:47:38.297  3460  5002 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:c65a7cb67fd18d68,UID:1051,IP:,} for src(10.111.222.1: 58664), dest(10.111.222.3:853, )
+12-05 11:47:38.342  3460  4049 I Firestack: tcp: c65a7cb67fd18d68 firewalled from 10.111.222.1:58664 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:47:40.701  3460  5001 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58666), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:47:41.539  3460  5002 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:f3eeffd23f6656cb,UID:1051,IP:,} for src(10.111.222.1: 58666), dest(10.111.222.3:853, )
+12-05 11:47:44.580  3460  4025 I Firestack: tcp: f3eeffd23f6656cb firewalled from 10.111.222.1:58666 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 3s
+12-05 11:49:30.506  3460  5090 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58698), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:49:30.748  3460  5092 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:4222943385538c14,UID:1051,IP:,} for src(10.111.222.1: 58698), dest(10.111.222.3:853, )
+12-05 11:49:30.754  3460  3498 I Firestack: tcp: 4222943385538c14 firewalled from 10.111.222.1:58698 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:50:04.705  3460  5090 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58724), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:50:05.100  3460  5092 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:c9cdb21d401a462f,UID:1051,IP:,} for src(10.111.222.1: 58724), dest(10.111.222.3:853, )
+12-05 11:50:05.105  3460  3503 I Firestack: tcp: c9cdb21d401a462f firewalled from 10.111.222.1:58724 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:53:00.088  3460  5346 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58732), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:53:00.445  3460  5348 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:00aa65ca3c582a11,UID:1051,IP:,} for src(10.111.222.1: 58732), dest(10.111.222.3:853, )
+12-05 11:53:00.476  3460  4049 I Firestack: tcp: 00aa65ca3c582a11 firewalled from 10.111.222.1:58732 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 11:53:02.488  3460  5346 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58734), dst: (10.111.222.3, 853), isRethink? false
+12-05 11:53:02.532  3460  5348 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:be8432e1b804cd2b,UID:1051,IP:,} for src(10.111.222.1: 58734), dest(10.111.222.3:853, )
+12-05 11:53:04.576  3460  3496 I Firestack: tcp: be8432e1b804cd2b firewalled from 10.111.222.1:58734 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 2s
+12-05 12:02:09.722  3460  5999 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58830), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:02:11.055  3460  6004 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:9447aa939b917804,UID:1051,IP:,} for src(10.111.222.1: 58830), dest(10.111.222.3:853, )
+12-05 12:02:11.196  3460  3494 I Firestack: tcp: 9447aa939b917804 firewalled from 10.111.222.1:58830 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 12:02:35.473  3460  5999 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58870), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:02:35.573  3460  6004 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:0f0e8cec72c6190f,UID:1051,IP:,} for src(10.111.222.1: 58870), dest(10.111.222.3:853, )
+12-05 12:02:39.603  3460  4046 I Firestack: tcp: 0f0e8cec72c6190f firewalled from 10.111.222.1:58870 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 4s
+12-05 12:05:46.887  3460  6246 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58874), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:05:48.069  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:5b247b159b0cac91,UID:1051,IP:,} for src(10.111.222.1: 58874), dest(10.111.222.3:853, )
+12-05 12:05:48.074  3460  3505 I Firestack: tcp: 5b247b159b0cac91 firewalled from 10.111.222.1:58874 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 12:06:17.838  3460  6246 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 58928), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:06:17.941  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:33d16200039ff857,UID:1051,IP:,} for src(10.111.222.1: 58928), dest(10.111.222.3:853, )
+12-05 12:06:20.985  3460  4025 I Firestack: tcp: 33d16200039ff857 firewalled from 10.111.222.1:58928 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 3s
+12-05 12:08:30.244  3460  6246 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 59000), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:08:30.539  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:75678b381dac4345,UID:1051,IP:,} for src(10.111.222.1: 59000), dest(10.111.222.3:853, )
+12-05 12:08:30.626  3460  3496 I Firestack: tcp: 75678b381dac4345 firewalled from 10.111.222.1:59000 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 12:09:12.484  3460  6246 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 59010), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:09:12.732  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:76e7e3585e2d1947,UID:1051,IP:,} for src(10.111.222.1: 59010), dest(10.111.222.3:853, )
+12-05 12:09:12.762  3460  4025 I Firestack: tcp: 76e7e3585e2d1947 firewalled from 10.111.222.1:59010 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 12:10:54.666  3460  6246 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 59060), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:10:55.026  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:7c0c901fc459f046,UID:1051,IP:,} for src(10.111.222.1: 59060), dest(10.111.222.3:853, )
+12-05 12:10:55.101  3460  4048 I Firestack: tcp: 7c0c901fc459f046 firewalled from 10.111.222.1:59060 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s
+12-05 12:15:03.144  7184  7292 I RethinkDnsVpn: preflow: returning uid: 1051 for src: (10.111.222.1, 59128), dst: (10.111.222.3, 853), isRethink? false
+12-05 12:15:05.272  7184  7293 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Block,CID:a5ebb1c956d03114,UID:1051,IP:,} for src(10.111.222.1: 59128), dest(10.111.222.3:853, )
+12-05 12:15:05.437  7184  7299 I Firestack: tcp: a5ebb1c956d03114 firewalled from 10.111.222.1:59128 => 10.111.222.3:853 (dom:  / real: 10.111.222.3) for 1051; stall? 0s

@@ -1,0 +1,90 @@
+# Journal d'exécution — RethinkDNS v0.5.8 sur émulateur Android 11 (emulator-5554), 2026-12-05
+# Format : "=== <cas> @ HH:MM:SS" = marqueur (aussi écrit dans logcat avec le tag QA_MARK)
+# probe = requête HTTP HEAD via toybox nc depuis adb shell (UID 2000, routé par le VPN)
+#
+# Étapes exécutées avant la mise en place du journal (reconstituées depuis la session) :
+# 11:26  TC-01 lancement : ANR « System UI isn't responding » (émulation lente) -> Wait ; onboarding affiché, Skip OK
+# 11:34:46 TC-02 START -> dialogue Rethink « Attention! » -> Proceed -> dialogue Android « Connection request » -> OK
+#          tun0 10.111.222.1/24 apparu en 11 s ; écran PROTECTED
+# 11:37  TC-03 trafic via tunnel (mode RDNS Default/DoH) : nc example.com / wikipedia.org -> Timeout x2
+#          logcat : Post "https://sky.rethinkdns.com/rec": x509: certificate signed by unknown authority
+#          (interception TLS du réseau du conteneur) ; écran : PROTECTED + « No Internet · 156 ms »
+# 11:40  passage en « System DNS » -> HTTP OK via tunnel (flux wikipedia.org:80 UID 2000 visible dans logcat)
+#
+=== TC-04 STOP @ 11:40:49   [ANNULÉ : bouton absent (écran DNS au premier plan) ; faux positif de détection tun (tunl0 vs tun1) -> refait à 11:44:17]
+=== TC-04 STOP @ 11:44:17
+tun:ABSENT après 17s
+NOT PROTECTED | DNS · off | START
+OK example.com 1656ms [HTTP/1.1 426 Upgrade Required]
+=== TC-05 toggles rapides x5 @ 11:45:13
+NOT PROTECTED | DNS · off | START
+tun:ABSENT
+=== TC-06 Wi-Fi -> 4G @ 11:49:59
+t+15s tun:UP KO example.com 11399ms [nc: Timeout]
+t+26s tun:UP KO example.com 10667ms [nc: Timeout]
+t+37s tun:UP KO example.com 10591ms [nc: Timeout]
+t+48s tun:UP KO example.com 10715ms [nc: Timeout]
+t+59s tun:UP KO example.com 10935ms [nc: Timeout]
+t+70s tun:UP KO example.com 10714ms [nc: Timeout]
+t+82s tun:UP KO example.com 10564ms [nc: Timeout]
+t+92s tun:UP KO example.com 10535ms [nc: Timeout]
+t+104s tun:UP KO example.com 11039ms [nc: Timeout]
+t+115s tun:UP KO example.com 10717ms [nc: Timeout]
+PROTECTED | System DNS | Connected · 1 ms | STOP
+=== CONTROLE 4G sans VPN @ 11:52:25
+OK example.com 1618ms [HTTP/1.1 426 Upgrade Required]
+KO example.com 1225ms []
+=== TC-06b VPN démarré directement en 4G @ 11:52:43
+OK example.com 11417ms [HTTP/1.1 426 Upgrade Required]
+OK example.com 11091ms [HTTP/1.1 426 Upgrade Required]
+OK example.com 11014ms [HTTP/1.1 426 Upgrade Required]
+=== TC-07 4G -> Wi-Fi @ 11:54:03
+t+18s tun:UP OK example.com 11377ms [HTTP/1.1 426 Upgrade Required]
+t+29s tun:UP OK example.com 11023ms [HTTP/1.1 426 Upgrade Required]
+PROTECTED | System DNS | Connected · 1 ms | STOP
+=== CONTROLE reconnexion Wi-Fi sans VPN @ 11:58:08
+Wi-Fi: Wifi is not connected après 73s sans VPN
+-> limite émulateur (pas un bug app) ; reconnexion manuelle
+avant: OK example.com 13078ms [HTTP/1.1 426 Upgrade Required]
+=== BUG-01 repro #2 Wi-Fi -> 4G @ 12:02:30
+t+15s tun:UP KO example.com 11664ms [nc: Timeout]
+t+27s tun:UP KO example.com 10883ms [nc: Timeout]
+t+38s tun:UP KO example.com 10806ms [nc: Timeout]
+t+49s tun:UP KO example.com 10641ms [nc: Timeout]
+t+60s tun:UP KO example.com 10640ms [nc: Timeout]
+t+71s tun:UP KO example.com 10784ms [nc: Timeout]
+t+83s tun:UP KO example.com 11142ms [nc: Timeout]
+t+94s tun:UP KO example.com 10776ms [nc: Timeout]
+PROTECTED | System DNS | Connected · 1 ms | STOP
+t+131s tun:UP KO example.com 10856ms [nc: Timeout]
+=== Contournement BUG-01 : STOP/START en 4G @ 12:05:04
+OK example.com 12457ms [HTTP/1.1 426 Upgrade Required]
+=== TC-07 4G -> Wi-Fi (VPN actif) @ 12:06:04
+Wi-Fi par défaut à t+16s
+t+16s tun:UP OK example.com 11650ms [HTTP/1.1 426 Upgrade Required]
+t+29s tun:UP OK example.com 11098ms [HTTP/1.1 426 Upgrade Required]
+t+41s tun:UP OK example.com 10821ms [HTTP/1.1 426 Upgrade Required]
+PROTECTED | System DNS | Connected · 1 ms | STOP
+=== Mesure fermeture TCP via VPN @ 12:07:18
+VPN ON  -w 5 : KO example.com 5618ms [nc: Timeout]
+VPN ON  -w 25 : OK example.com 15349ms [HTTP/1.1 426 Upgrade Required]
+1er octet après -1941ms   [MESURE INVALIDE : date +%N non supportée par toybox, ignorée]
+VPN ON, IP directe (sans DNS) : OK 172.66.147.243 892ms [HTTP/1.1 426 Upgrade Required]
+VPN ON, IP directe (sans DNS) : OK 172.66.147.243 1228ms [HTTP/1.1 426 Upgrade Required]
+=== TC-08 Mode avion ON (VPN actif) @ 12:08:22
+avion ON: tun:UP | PROTECTED | System DNS | Connected · 1 ms | STOP | KO example.com 8591ms [nc: Timeout]
+=== TC-08 Mode avion OFF @ 12:09:00
+t+23s tun:UP OK example.com 16107ms [HTTP/1.1 426 Upgrade Required]
+PROTECTED | System DNS | Connected · 1 ms | STOP
+=== TC-09 arrière-plan (HOME) pid=3460 @ 12:10:37
+pid avant=3460 après=3460 | tun:UP | OK example.com 11097ms [HTTP/1.1 426 Upgrade Required]
+=== TC-09b Doze forcé @ 12:13:07
+doze: ACTIVE | tun:UP | OK example.com 11295ms [HTTP/1.1 426 Upgrade Required]
+=== TC-10 force-stop @ 12:13:53
+après force-stop: pid=[] tun:ABSENT | OK example.com 910ms [HTTP/1.1 426 Upgrade Required]
+relance: WAITING | System DNS | Inactive | tun:UP
+relance +45s:  | tun:UP | KO example.com 12464ms []   [pendant l'ANR de l'UI (dialogue « isn't responding » ouvert)]
+-> ANR 12:14 : thread main dans RenderNode.nCreate (rendu), famine CPU de l'émulation TCG -> PAS un bug app
+=== TC-12 inspection proxy (mitmproxy) @ 12:17:47
+=== TC-12 téléchargement blocklists via proxy @ 12:22:12
+TC-12: app contourne le proxy système, TLS non trusté rejeté (OkHttp: Trust anchor not found ; Go/DoH: x509 unknown authority) -> conforme

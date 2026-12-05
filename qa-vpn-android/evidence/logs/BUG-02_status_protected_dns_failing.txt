@@ -1,0 +1,20 @@
+12-05 11:37:24.204  3460  4025 I Firestack: proxy: base: dial(tcp) to =>sky.rethinkdns.com:443 (via Base), ka? false, sz? -2 (neither net.TCPConn nor net.UDPConn); err? <nil>
+12-05 11:37:24.328  3460  4025 W Firestack: doh: fetch #0 (cont? false) px: Base[]; err: Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by unknown authority
+12-05 11:37:24.328  3460  4025 W Firestack: doh: fetch: https://sky.rethinkdns.com/rec, mayech? false / echdialer? false, err: Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by unknown authority
+12-05 11:37:24.328  3460  4025 I Firestack: doh: close failing doh conn sky.rethinkdns.com; why? Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by unknown authority
+12-05 11:37:24.335  3460  4046 W Firestack: cache: barrier: (k: wikipedia.org:1:0) hit? false / hitans? false / stale? true / sent? true / hangover? true, barrier: bumps=0; expiry=Jan  1 00:00:00; s=id: Preferred (fid: 729350f1a7ec0f87 / DNS-over-HTTPS by tunn
+12-05 11:37:24.336  3460  4046 I Firestack: alg: q: abort no ans on CachePreferred+NoTransport[2000] (fid: 729350f1a7ec0f87); self? false synth? false; qerr Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by u
+12-05 11:37:24.337  3460  4046 E Firestack: dns: udp: for 2000 (fid: 729350f1a7ec0f87) err! tot: 0, t: 250ms, Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by unknown authority | dns: no connectivity | dns: 
+12-05 11:37:29.097  3460  3494 W Firestack: cache: barrier: (k: wikipedia.org:1:0) hit? false / hitans? false / stale? true / sent? false / hangover? true, barrier: bumps=0; expiry=Jan  1 00:00:00; s=id: Preferred (fid: 729350f1a7ec0f87 / DNS-over-HTTPS by tun
+12-05 11:37:29.101  3460  3494 I Firestack: alg: q: abort no ans on CachePreferred+NoTransport[2000] (fid: 729350f1a7ec0f87); self? false synth? false; qerr Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by u
+12-05 11:37:29.106  3460  3494 E Firestack: dns: udp: for 2000 (fid: 729350f1a7ec0f87) err! tot: 1, t: 5.019791s, Post "https://sky.rethinkdns.com/rec": tls: failed to verify certificate: x509: certificate signed by unknown authority | dns: no connectivity | d
+12-05 12:08:25.672  3460  4006 I RethinkDnsVpn: nw lifecycle; NETWORK_LOST, netId: 101, ssid: null
+12-05 12:08:26.440  3460  6236 I ConnectivityEvents: inform network change: 0, useActive? true, metered? false
+12-05 12:08:26.441  3460  6236 I RethinkDnsVpn: getUnderlays: use active? true; fail-open? true; null on lockdown? false; networks: null; null-underlay? true
+12-05 12:08:26.441  3460  6236 W RethinkDnsVpn: getUnderlays: no underlying networks found
+12-05 12:08:26.537  3460  6236 I RethinkDnsVpn: VpnService;; nw disconnect, restart vpn? false
+12-05 12:08:29.062  3460  4006 I RethinkDnsVpn: nw lifecycle; NETWORK_LOST, netId: 113, ssid: null
+12-05 12:08:30.569  3460  6236 I ConnectivityEvents: inform network change: 0, useActive? true, metered? true
+12-05 12:08:30.570  3460  6236 I RethinkDnsVpn: getUnderlays: use active? true; fail-open? true; null on lockdown? false; networks: null; null-underlay? true
+12-05 12:08:30.570  3460  6236 W RethinkDnsVpn: getUnderlays: no underlying networks found
+12-05 12:08:30.621  3460  6236 I RethinkDnsVpn: VpnService;; nw disconnect, restart vpn? false

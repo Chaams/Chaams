@@ -59,3 +59,11 @@
 - Décisions : brouillon via `$.model.fork` (seul le résumé quitte la session, pas l'historique) ; secrets masqués à la génération et à l'envoi ; id SHA-256 gardé 7 jours dans `$.store` contre les doublons ; le modèle ne peut pas envoyer ni relayer un message portant l'en-tête de passation (anti-boucle).
 - Vérifié : `claude plugin validate` OK (avertissements auteur/icône), 8 tests OK (`claude plugin test`). Pas encore testé entre deux vraies sessions.
 - Prochaines étapes : essai réel entre deux sessions (le mod doit être installé des deux côtés) ; éventuellement une marketplace pour l'installer avec `/plugin install`.
+
+## 2026-12-05 — QA Android : app VPN gratuite (RethinkDNS)
+- Créé `qa-vpn-android/` : plan de test, 13 cas de test avec résultats, 4 rapports de bugs, preuves (captures, logcat, trace ANR, pcap, extrait mitmproxy), scripts (`scripts/env.sh`, `scripts/pcap_summary.py`).
+- App : RethinkDNS v0.5.8 (F-Droid, gratuite, open source, sans compte). C'est un VPN local (DNS + pare-feu).
+- Environnement : SDK en ligne de commande + émulateur Android 11 x86_64 **sans KVM** (TCG, très lent). Pas d'Android Studio (pas d'écran), pas de vrai téléphone. mitmproxy + pcap à la place de Charles/Proxyman.
+- Bugs : BUG-01 bascule Wi-Fi→4G = plus de trafic, pas de reprise (2/2) ; BUG-02 statut « PROTECTED » trompeur ; BUG-03 System DNS inactif (~10 s par résolution) ; BUG-04 sondes DoT vers le DNS du tunnel sur l'interface physique.
+- Écartés (environnement) : ANR de l'interface (traces : rendu, CPU saturé), Wi-Fi émulé qui ne se reconnecte pas seul, DoH bloqué par l'interception TLS du conteneur.
+- Prochaines étapes : confirmer BUG-01/03 sur un vrai téléphone ; éventuellement signaler les bugs en amont (github.com/celzero/rethink-app) après vérification sur la dernière version.

@@ -1,0 +1,132 @@
+Paquets lus : 8629
+
+## 11:36 [-]
+  DNS clair: www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, connectivitycheck.gstatic.com (type 1) x1, play.googleapis.com (type 28) x1, play.googleapis.com (type 1) x1, ipv4only.arpa (type 28) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 172.67.70.254:443 x13, 142.251.150.120:80 x1, 142.251.155.119:443 x1, 172.217.115.4:80 x1, 10.111.222.3:853 x1
+## 11:37 [-]
+  SYN TCP  : 172.67.70.254:443 x4
+## 11:38 [-]
+  DNS clair: www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1, play.googleapis.com (type 28) x1, play.googleapis.com (type 1) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 142.251.157.119:443 x1, 142.251.150.120:80 x1, 172.217.113.4:80 x1
+## 11:39 [-]
+  DNS clair: ipv4only.arpa (type 28) x1, ipv4only.arpa (type 1) x1
+## 11:40 [TC-04 STOP]
+  DNS clair: example.com (type 28) x1, example.com (type 1) x1, wikipedia.org (type 28) x1, wikipedia.org (type 1) x1
+  SYN TCP  : 172.66.147.243:80 x1, 208.80.153.224:80 x1
+## 11:41 [TC-04 STOP]
+  DNS clair: time.android.com (type 1) x1
+  SYN TCP  : 172.66.147.243:80 x1
+## 11:43 [TC-04 STOP]
+  SYN TCP  : 172.66.147.243:80 x1
+## 11:44 [TC-04 STOP]
+  DNS clair: www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, time.android.com (type 28) x1, time.android.com (type 1) x1, www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 142.251.150.120:80 x1, 142.251.153.119:443 x1, 142.251.156.119:80 x1, 172.66.147.243:80 x1
+## 11:45 [TC-05 toggles rapides x5]
+  DNS clair: ipv4only.arpa (type 28) x1, time.android.com (type 28) x1
+  SYN TCP  : 172.67.70.254:443 x8, 104.21.83.62:443 x3, 10.111.222.3:853 x1
+## 11:46 [TC-05 toggles rapides x5]
+  DNS clair: ipv4only.arpa (type 28) x2, time.android.com (type 28) x2, time.android.com (type 1) x1
+  SYN TCP  : 104.21.83.62:443 x10, 104.26.15.30:443 x7, 172.67.70.254:443 x4, 2606:4700:20::ac43:46fe:443 x3, 10.111.222.3:853 x2, 2606:4700:20::681a:e1e:443 x1
+## 11:47 [TC-05 toggles rapides x5]
+  DNS clair: ipv4only.arpa (type 28) x2, time.android.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 1) x1, www.google.com (type 1) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 104.21.83.62:443 x10, 172.67.70.254:443 x10, 10.111.222.3:853 x2, 104.26.15.30:443 x2, 2606:4700:20::681a:e1e:443 x2, 142.251.150.120:80 x1
+## 11:49 [TC-06 Wi-Fi -> 4G]
+  DNS clair: time.android.com (type 28) x1, ipv4only.arpa (type 28) x1, time.android.com (type 1) x1, example.com (type 28) x1, example.com (type 1) x1
+  SYN TCP  : 172.67.70.254:443 x6, 104.26.15.30:443 x2, 104.21.83.62:443 x2, 10.111.222.3:853 x1, 172.66.147.243:80 x1
+## 11:50 [TC-06 Wi-Fi -> 4G]
+  DNS clair: example.com (type 28) x5, example.com (type 1) x1
+## 11:51 [TC-06 Wi-Fi -> 4G]
+  DNS clair: example.com (type 28) x5, time.android.com (type 1) x1
+## 11:52 [TC-06b VPN démarré directement en 4G]
+  DNS clair: example.com (type 28) x2, time.android.com (type 28) x1, ipv4only.arpa (type 28) x1
+  SYN TCP  : 172.66.147.243:80 x2, 10.111.222.3:853 x1
+## 11:53 [TC-06b VPN démarré directement en 4G]
+  DNS clair: example.com (type 28) x3
+  SYN TCP  : 104.26.15.30:443 x5, 172.67.70.254:443 x4, 172.66.147.243:80 x3, 104.21.83.62:443 x2
+## 11:54 [TC-07 4G -> Wi-Fi]
+  DNS clair: example.com (type 28) x2
+  SYN TCP  : 172.66.147.243:80 x2
+## 11:57 [TC-07 4G -> Wi-Fi]
+  DNS clair: www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 142.251.150.120:80 x1, 142.251.150.119:443 x1, 142.251.154.119:80 x1
+## 11:58 [CONTROLE reconnexion Wi-Fi sans VPN]
+  DNS clair: time.android.com (type 28) x1, time.android.com (type 1) x1
+## 11:59 [CONTROLE reconnexion Wi-Fi sans VPN]
+  DNS clair: time.android.com (type 28) x1
+  SYN TCP  : 10.0.2.3:853 x1
+## 12:00 [CONTROLE reconnexion Wi-Fi sans VPN]
+  DNS clair: connectivitycheck.gstatic.com (type 28) x12, www.google.com (type 28) x12, play.googleapis.com (type 28) x2, connectivitycheck.gstatic.com (type 1) x1, www.google.com (type 1) x1, time.android.com (type 28) x1
+  SNI TLS  : www.google.com x6
+  SYN TCP  : 142.251.150.120:80 x6, 142.251.157.119:443 x2, 142.251.154.119:443 x1, 142.251.154.119:80 x1, 142.251.156.119:443 x1, 142.251.155.119:80 x1
+## 12:01 [CONTROLE reconnexion Wi-Fi sans VPN]
+  DNS clair: www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, time.android.com (type 28) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 142.251.157.119:443 x1, 142.251.150.120:80 x1, 142.251.155.119:80 x1
+## 12:02 [BUG-01 repro #2 Wi-Fi -> 4G]
+  DNS clair: example.com (type 28) x4, www.google.com (type 28) x2, connectivitycheck.gstatic.com (type 28) x2, ipv4only.arpa (type 28) x1, time.android.com (type 1) x1, play.googleapis.com (type 28) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 104.21.83.62:443 x8, 104.26.15.30:443 x3, 2606:4700:20::681a:e1e:443 x2, 2606:4700:20::ac43:46fe:443 x2, 10.111.222.3:853 x1, 142.251.150.120:80 x1
+## 12:03 [BUG-01 repro #2 Wi-Fi -> 4G]
+  DNS clair: example.com (type 28) x5, example.com (type 1) x1
+## 12:04 [BUG-01 repro #2 Wi-Fi -> 4G]
+  DNS clair: example.com (type 28) x1
+## 12:05 [Contournement BUG-01 : STOP/START en 4G]
+  DNS clair: time.android.com (type 28) x1, time.android.com (type 1) x1, ipv4only.arpa (type 28) x1, example.com (type 28) x1
+  SYN TCP  : 104.21.83.62:443 x4, 2606:4700:20::681a:e1e:443 x4, 172.67.70.254:443 x4, 104.26.15.30:443 x3, 2606:4700:20::681a:f1e:443 x3, 2606:4700:20::ac43:46fe:443 x2
+## 12:06 [TC-07 4G -> Wi-Fi (VPN actif)]
+  DNS clair: www.google.com (type 28) x12, connectivitycheck.gstatic.com (type 28) x12, play.googleapis.com (type 28) x4, example.com (type 28) x3, www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1
+  SNI TLS  : www.google.com x6
+  SYN TCP  : 142.251.150.120:80 x6, 172.66.147.243:80 x4, 142.251.157.119:443 x2, 142.251.155.119:443 x2, 10.0.2.3:853 x1, 142.251.157.119:80 x1
+## 12:07 [Mesure fermeture TCP via VPN]
+  DNS clair: www.google.com (type 28) x4, connectivitycheck.gstatic.com (type 28) x4, example.com (type 28) x3, play.googleapis.com (type 28) x2, www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1
+  SNI TLS  : www.google.com x2
+  SYN TCP  : 172.66.147.243:80 x3, 142.251.157.119:443 x2, 142.251.150.120:80 x2, 172.217.114.4:80 x1, 172.217.117.4:80 x1
+## 12:08 [TC-08 Mode avion ON (VPN actif)]
+  SYN TCP  : 172.66.147.243:80 x1
+## 12:09 [TC-08 Mode avion OFF]
+  DNS clair: www.google.com (type 28) x12, connectivitycheck.gstatic.com (type 28) x11, connectivitycheck.gstatic.com (type 1) x1, www.google.com (type 1) x1, example.com (type 28) x1, time.android.com (type 1) x1
+  SNI TLS  : www.google.com x5
+  SYN TCP  : 142.251.150.120:80 x5, 142.251.151.119:80 x2, 10.0.2.3:853 x1, 142.251.155.119:443 x1, 142.251.156.119:80 x1, 142.251.156.119:443 x1
+## 12:10 [TC-09 arrière-plan (HOME) pid=3460]
+  DNS clair: connectivitycheck.gstatic.com (type 28) x9, www.google.com (type 28) x8, connectivitycheck.gstatic.com (type 1) x2, play.googleapis.com (type 28) x1, play.googleapis.com (type 1) x1, www.google.com (type 1) x1
+  SNI TLS  : www.google.com x4
+  SYN TCP  : 142.251.150.120:80 x5, 142.251.152.119:443 x1, 142.251.151.119:80 x1, 142.251.150.119:443 x1, 172.217.114.4:80 x1, 10.0.2.3:853 x1
+## 12:11 [TC-09 arrière-plan (HOME) pid=3460]
+  DNS clair: www.google.com (type 28) x9, connectivitycheck.gstatic.com (type 28) x8, play.googleapis.com (type 28) x2, play.googleapis.com (type 1) x1
+  SNI TLS  : www.google.com x5
+  SYN TCP  : 142.251.150.120:80 x4, 142.251.157.119:80 x2, 142.251.150.119:443 x2, 142.251.157.119:443 x1, 142.251.155.119:443 x1, 172.217.119.4:80 x1
+## 12:12 [TC-09 arrière-plan (HOME) pid=3460]
+  DNS clair: connectivitycheck.gstatic.com (type 28) x2, www.google.com (type 28) x2, example.com (type 28) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 142.251.150.120:80 x1, 142.251.153.119:443 x1, 142.251.155.119:80 x1, 172.66.147.243:80 x1
+## 12:13 [TC-10 force-stop]
+  DNS clair: connectivitycheck.gstatic.com (type 28) x4, www.google.com (type 28) x4, www.google.com (type 1) x2, example.com (type 28) x1, example.com (type 1) x1, time.android.com (type 28) x1
+  SNI TLS  : www.google.com x2
+  SYN TCP  : 142.251.150.120:80 x2, 142.251.153.119:443 x1, 142.251.153.119:80 x1, 142.251.151.119:443 x1, 142.251.155.119:80 x1, 104.20.23.154:80 x1
+## 12:14 [TC-10 force-stop]
+  DNS clair: example.com (type 28) x1, ipv4only.arpa (type 28) x1
+  SYN TCP  : 104.20.23.154:80 x1, 10.111.222.3:853 x1
+## 12:15 [TC-10 force-stop]
+  DNS clair: connectivitycheck.gstatic.com (type 28) x2, www.google.com (type 28) x2, time.android.com (type 1) x1, connectivitycheck.gstatic.com (type 1) x1, example.com (type 28) x1
+  SNI TLS  : www.google.com x1
+  SYN TCP  : 172.67.70.254:443 x2, 104.26.15.30:443 x1, 142.251.155.119:443 x1, 142.251.150.120:80 x1, 142.251.150.119:80 x1
+## 12:16 [TC-10 force-stop]
+  DNS clair: time.android.com (type 1) x1
+  SYN TCP  : 104.20.23.154:80 x1
+## 12:18 [TC-12 inspection proxy (mitmproxy)]
+  DNS clair: www.google.com (type 1) x1, connectivitycheck.gstatic.com (type 28) x1, www.google.com (type 28) x1, connectivitycheck.gstatic.com (type 1) x1
+  SYN TCP  : 10.0.2.2:8080 x3
+## 12:19 [TC-12 inspection proxy (mitmproxy)]
+  DNS clair: www.google.com (type 28) x1, connectivitycheck.gstatic.com (type 28) x1, www.google.com (type 1) x1
+  SYN TCP  : 10.0.2.2:8080 x3
+## 12:22 [TC-12 téléchargement blocklists via proxy]
+  DNS clair: dl.rethinkdns.com (type 28) x4, dl.rethinkdns.com (type 1) x1
+  SNI TLS  : dl.rethinkdns.com x24, dns.quad9.net x16, cloudflare-dns.com x16, dns.google x16
+  SYN TCP  : 2606:4700:4700::1111:443 x11, 2001:4860:4860::8844:443 x11, 2620:fe::9:443 x10, 2620:fe::fe:443 x9, 2606:4700:4700::1001:443 x9, 2001:4860:4860::8888:443 x9
+
+Totaux DNS en clair : 311

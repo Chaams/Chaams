@@ -1,0 +1,13 @@
+# Extrait de la console mitmdump, 1er passage (12:17–12:20, proxy global 10.0.2.2:8080).
+# Le fichier console de ce passage a été écrasé au redémarrage de mitmdump (12:22) ;
+# lignes recopiées depuis la sortie terminal de la session.
+[12:19:37.500][127.0.0.1:54002] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:19:37.838][127.0.0.1:54010] server connect www.google.com:443 (142.251.157.119:443)
+[12:19:37.913][127.0.0.1:54010] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[12:19:38.033][127.0.0.1:54010] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (tls alert certificate unknown)
+[12:19:38.125][127.0.0.1:54026] server connect play.googleapis.com:80 (172.217.113.4:80)
+127.0.0.1:54026: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+# 2e passage (12:22, avec ssl_verify_upstream_trusted_ca) : aucune requête de RethinkDNS
+# n'est passée par le proxy -> l'app contourne le proxy système (cf. logcat 12:22:30,
+# DownloadManager: SSLHandshakeException ... Trust anchor for certification path not found).

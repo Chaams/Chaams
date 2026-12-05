@@ -1,0 +1,25 @@
+12-05 12:07:39.943  3460  6249 I ProxyLogs: no proxy ids found for 2000, , 0, example.com; returning System
+12-05 12:07:39.963  3460  6249 I ProxyLogs: no proxy ids found for 2000, , 0, example.com; returning Base
+12-05 12:07:39.964  3460  6249 I RethinkDnsVpn: TunDnsManager onQuery: for 2000, example.com, returning DNSOpts{UID:2000,IPCSV:,TIDCSV:CacheSystem:Base,TIDSECCSV:,NOBLOCK:false,}
+12-05 12:07:39.970  3460  4046 W Firestack: dns: fwd: CacheSystem missing or inactive; using CacheGoos instead
+12-05 12:07:40.000  3460  4046 W Firestack: dns53: goosr: err(lookup example.com.: no such host) / size(0)
+12-05 12:07:40.001  3460  4046 W Firestack: cache: barrier: (k: example.com:28:0) hit? false / hitans? false / stale? true / sent? true / hangover? true, barrier: bumps=0; expiry=Jan  1 00:00:00; s=id: Goos (fid: a956a32b2e42ab50 / DNS by tunnel), t: 25ms, q: 
+12-05 12:07:40.001  3460  4046 W Firestack: cache: barrier: hangover(k: example.com:28:0); sent? true, discard ans (has? false)
+12-05 12:07:40.001  3460  4046 I Firestack: alg: q: abort no ans on CacheGoos+NoTransport[2000] (fid: a956a32b2e42ab50); self? false synth? false; qerr lookup example.com.: no such host | dns: no connectivity
+12-05 12:07:40.002  3460  4046 E Firestack: dns: udp: for 2000 (fid: a956a32b2e42ab50) err! tot: 0, t: 65ms, lookup example.com.: no such host | dns: no connectivity | dns: no answer
+12-05 12:07:41.173  3460  6189 W Firestack: dns: fwd: System missing or inactive; using Goos instead
+12-05 12:07:41.179  3460  6189 W Firestack: dns: fwd: System missing or inactive; using Goos instead
+12-05 12:07:44.914  3460  6249 I ProxyLogs: no proxy ids found for 2000, , 0, example.com; returning System
+12-05 12:07:44.945  3460  6249 I ProxyLogs: no proxy ids found for 2000, , 0, example.com; returning Base
+12-05 12:07:44.952  3460  6249 I RethinkDnsVpn: TunDnsManager onQuery: for 2000, example.com, returning DNSOpts{UID:2000,IPCSV:,TIDCSV:CacheSystem:Base,TIDSECCSV:,NOBLOCK:false,}
+12-05 12:07:44.965  3460  4048 W Firestack: dns: fwd: CacheSystem missing or inactive; using CacheGoos instead
+12-05 12:07:44.972  3460  3496 W Firestack: cache: barrier: (k: example.com:28:0) hit? false / hitans? false / stale? true / sent? false / hangover? true, barrier: bumps=0; expiry=Jan  1 00:00:00; s=id: Goos (fid: a956a32b2e42ab50 / DNS by tunnel), t: 25ms, q:
+12-05 12:07:44.972  3460  3496 W Firestack: cache: barrier: hangover(k: example.com:28:0); sent? false, discard ans (has? false)
+12-05 12:07:44.973  3460  3496 I Firestack: alg: q: abort no ans on CacheGoos+NoTransport[2000] (fid: a956a32b2e42ab50); self? false synth? false; qerr lookup example.com.: no such host | dns: no connectivity
+12-05 12:07:44.974  3460  3496 E Firestack: dns: udp: for 2000 (fid: a956a32b2e42ab50) err! tot: 1, t: 5.037582s, lookup example.com.: no such host | dns: no connectivity | dns: no answer
+12-05 12:07:46.217  3460  6238 W Firestack: dns: fwd: System missing or inactive; using Goos instead
+12-05 12:07:46.234  3460  6238 W Firestack: dns: fwd: System missing or inactive; using Goos instead
+12-05 12:07:50.000  3460  6248 I ProxyLogs: no proxy ids found for 2000, 172.66.147.243, 80, example.com; returning Exit
+12-05 12:07:50.010  3460  6248 I RethinkDnsVpn: flow/inflow: returning mark: Mark{PIDCSV:Exit,CID:831c509fc0d88b68,UID:2000,IP:,} for src(10.111.222.1: 56918), dest(172.66.147.243:80, example.com)
+12-05 12:07:51.334  3460  6189 W Firestack: dns: fwd: System missing or inactive; using Goos instead
+12-05 12:07:51.365  3460  6189 W Firestack: dns: fwd: System missing or inactive; using Goos instead

@@ -1,0 +1,19 @@
+11:40:49,TC-04 STOP
+11:44:17,TC-04 STOP
+11:45:13,TC-05 toggles rapides x5
+11:49:59,TC-06 Wi-Fi -> 4G
+11:52:25,CONTROLE 4G sans VPN
+11:52:43,TC-06b VPN démarré directement en 4G
+11:54:03,TC-07 4G -> Wi-Fi
+11:58:08,CONTROLE reconnexion Wi-Fi sans VPN
+12:02:30,BUG-01 repro #2 Wi-Fi -> 4G
+12:05:04,Contournement BUG-01 : STOP/START en 4G
+12:06:04,TC-07 4G -> Wi-Fi (VPN actif)
+12:07:18,Mesure fermeture TCP via VPN
+12:08:22,TC-08 Mode avion ON (VPN actif)
+12:09:00,TC-08 Mode avion OFF
+12:10:37,TC-09 arrière-plan (HOME) pid=3460
+12:13:07,TC-09b Doze forcé
+12:13:53,TC-10 force-stop
+12:17:47,TC-12 inspection proxy (mitmproxy)
+12:22:12,TC-12 téléchargement blocklists via proxy
