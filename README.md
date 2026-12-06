@@ -17,6 +17,8 @@ The selection is measured, not assumed: on qistas' 118-test suite, 60 bugs seede
 
 | Repository | What it decides |
 | --- | --- |
+| [social-publish-gate](https://github.com/Chaams/social-publish-gate) | whether a post may be published, then publishes it: media rules, quota, idempotency, and a hard stop on a policy block |
+| [social-media-generator](https://github.com/Chaams/social-media-generator) | turns text into cards and vertical video at the exact platform sizes, with a manifest the gate accepts |
 | [release-readiness-gate](https://github.com/Chaams/release-readiness-gate) | GO / GO WITH RISKS / NO-GO, from JUnit reports, requirements and open defects |
 | [ai-shot-qa](https://github.com/Chaams/ai-shot-qa) | whether a generated or Blender-rendered shot is usable: frozen frames, flashes, jumps, colour drift, loop seam |
 | [qa-automation-framework](https://github.com/Chaams/qa-automation-framework) | E2E, API contracts, access control, Kafka flow and k6 thresholds, against its own system under test |
