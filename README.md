@@ -24,6 +24,7 @@ The selection is measured, not assumed: on qistas' 118-test suite, 60 bugs seede
 | [qa-automation-framework](https://github.com/Chaams/qa-automation-framework) | E2E, API contracts, access control, Kafka flow and k6 thresholds, against its own system under test |
 | [clinical-edit-checks](https://github.com/Chaams/clinical-edit-checks) | data queries from clinical forms, with a tamper-evident audit trail |
 | [ai-gamedev-orchestrator](https://github.com/Chaams/ai-gamedev-orchestrator) | Blender → validation → Unreal, driven over MCP |
+| [android-vpn-qa](https://github.com/Chaams/android-vpn-qa) | whether a free Android VPN's tunnel is real: routes, DNS, egress IP, lifecycle, with raw ADB evidence and the bugs it found |
 
 ## Stack
 
