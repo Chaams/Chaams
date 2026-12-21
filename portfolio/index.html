@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio : projets, compétences, parcours et contact.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff7a45'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><span class="mono" id="loader-mark"></span><span class="loader-bar"><i></i></span></div>
+
+  <header class="nav">
+    <a href="#top" class="brand mono" id="brand"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Projets</a>
+      <a href="#formation">Formation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" class="icon-btn" aria-label="Changer de thème">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="badge"><span class="dot"></span><span id="available"></span></p>
+      <h1><span id="name"></span><br><span class="accent" id="role"></span></h1>
+      <p class="lead" id="tagline"></p>
+      <div class="cta">
+        <a class="btn primary" href="#projets">Voir mes projets</a>
+        <a class="btn" href="#contact">Me contacter</a>
+        <a class="btn ghost" id="cv" hidden download>Télécharger le CV</a>
+      </div>
+      <ul class="stats" id="stats"></ul>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+    <section id="competences" class="wrap section reveal">
+      <h2><span class="num mono">01</span> Compétences</h2>
+      <div class="grid-2">
+        <div id="skills"></div>
+        <div id="chips"></div>
+      </div>
+    </section>
+
+    <section id="parcours" class="wrap section reveal">
+      <h2><span class="num mono">02</span> Parcours</h2>
+      <ol class="timeline" id="experience"></ol>
+    </section>
+
+    <section id="projets" class="wrap section reveal">
+      <h2><span class="num mono">03</span> Projets</h2>
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="cards" id="projects"></div>
+    </section>
+
+    <section id="formation" class="wrap section reveal">
+      <h2><span class="num mono">04</span> Formation & langues</h2>
+      <div class="grid-3">
+        <div><h3>Diplômes</h3><div id="education"></div></div>
+        <div><h3>Langues</h3><ul class="plain" id="languages"></ul></div>
+        <div><h3>Certifications & activités</h3><ul class="diamond" id="extras"></ul></div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section reveal">
+      <h2><span class="num mono">05</span> Contact</h2>
+      <p class="lead">Un projet, un stage ou une question ? Écrivez-moi, je réponds rapidement.</p>
+      <div class="contact" id="contact-list"></div>
+      <p class="muted mono" id="location"></p>
+    </section>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span id="copy"></span>
+    <span>HTML · CSS · JS, sans framework</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
