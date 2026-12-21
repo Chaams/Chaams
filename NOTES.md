@@ -73,3 +73,8 @@
 - Sections : accueil + stats, compétences (barres + pastilles), parcours, projets filtrables, formation/langues, contact. Thème clair/sombre.
 - Déployé sur Vercel : https://portfolio-chaams.vercel.app (projet `portfolio-chaams`, déploiement par fichiers, pas relié à Git).
 - À faire : remplacer les textes entre crochets, puis redéployer.
+
+## 2026-12-21 — Refonte de chaams.github.io (dépôt Chaams.github.io)
+- PR #2 fusionnée dans `main` (commit ba90b91) ; site en ligne vérifié en FR, thème clair et AR mobile, sans erreur.
+- Ajouts : scène Three.js `assets/hero3d.js`, écran de chargement, bandeau défilant, sections numérotées 01–06, filtres de projets (`data-track`), section Formation, contact en cartes.
+- Toujours modifier `i18n/index.html` + `i18n/strings.txt`, puis `python i18n/build.py` (ne pas éditer les pages générées).
