@@ -67,3 +67,9 @@
 - Bugs : BUG-01 bascule Wi-Fi→4G = plus de trafic, pas de reprise (2/2) ; BUG-02 statut « PROTECTED » trompeur ; BUG-03 System DNS inactif (~10 s par résolution) ; BUG-04 sondes DoT vers le DNS du tunnel sur l'interface physique.
 - Écartés (environnement) : ANR de l'interface (traces : rendu, CPU saturé), Wi-Fi émulé qui ne se reconnecte pas seul, DoH bloqué par l'interception TLS du conteneur.
 - Prochaines étapes : confirmer BUG-01/03 sur un vrai téléphone ; éventuellement signaler les bugs en amont (github.com/celzero/rethink-app) après vérification sur la dernière version.
+
+## 2026-12-21 — Site portfolio (inspiré de la structure de ryhemmekni.github.io)
+- Dossier `portfolio/` : HTML/CSS/JS sans framework, tout le contenu dans `data.js` (champs `[ ... ]` à remplir).
+- Sections : accueil + stats, compétences (barres + pastilles), parcours, projets filtrables, formation/langues, contact. Thème clair/sombre.
+- Déployé sur Vercel : https://portfolio-chaams.vercel.app (projet `portfolio-chaams`, déploiement par fichiers, pas relié à Git).
+- À faire : remplacer les textes entre crochets, puis redéployer.
